@@ -1,6 +1,6 @@
 export interface Experience {
   company: string;
-  url: string;
+  url?: string;
   title: { en: string; es: string };
   startDate: string;
   endDate?: string;
@@ -8,6 +8,27 @@ export interface Experience {
 }
 
 export const experience: Experience[] = [
+  {
+    company: 'White Ads Media',
+    title: { en: 'Tech Lead', es: 'Tech Lead' },
+    startDate: '2026-11-04',
+    responsibilities: {
+      en: [
+        'Lead a team of three interns and coordinate technical priorities across the department.',
+        'Set technical direction across architecture, security, DevOps and delivery readiness.',
+        'Coordinate production stability, incident response, testing standards and code review practices.',
+        'Guide the progressive migration of WAI Center, WAI Clients and WAI Tools while maintaining continuity for WAM-UP.',
+        'Coordinate delivery work for Doña Carmen, including scope definition, functional validation, security and deployment readiness.',
+      ],
+      es: [
+        'Lidero un equipo de tres becarios y coordino las prioridades tecnicas del departamento.',
+        'Defino la direccion tecnica en arquitectura, seguridad, DevOps y preparacion de entregas.',
+        'Coordino la estabilidad en produccion, la respuesta ante incidencias, los estandares de testing y las practicas de revision de codigo.',
+        'Guio la migracion progresiva de WAI Center, WAI Clients y WAI Tools manteniendo la continuidad de WAM-UP.',
+        'Coordino el trabajo de entrega de Dona Carmen, incluyendo la definicion de alcance, la validacion funcional, la seguridad y la preparacion del despliegue.',
+      ],
+    },
+  },
   {
     company: 'BBVA Technology',
     url: 'https://www.bbvatechnology.com/',

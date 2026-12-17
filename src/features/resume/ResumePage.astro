@@ -1,6 +1,7 @@
 ---
 import type { Lang, UIKey } from '../../shared/i18n/translations';
 import { experience } from '../experience/data';
+import { formatExperiencePeriod } from '../experience/formatExperiencePeriod';
 import { skills } from '../skills/data';
 
 interface Props {
@@ -167,8 +168,6 @@ const proficiencyOrder = { expert: 0, advanced: 1, intermediate: 2, beginner: 3 
           <div class="space-y-8 print:space-y-5">
             {
               experience.map((job) => {
-                const start = formatDate(job.startDate, lang);
-                const end = job.endDate ? formatDate(job.endDate, lang) : t('exp.present');
                 const title = job.title[lang];
                 const responsibilities = job.responsibilities[lang];
                 return (
@@ -200,7 +199,7 @@ const proficiencyOrder = { expert: 0, advanced: 1, intermediate: 2, beginner: 3 
                         }
                       </div>
                       <span class="whitespace-nowrap text-xs text-gray-400 dark:text-gray-500 print:text-gray-500">
-                        {start} - {end}
+                        {formatExperiencePeriod(job, lang)}
                       </span>
                     </div>
                     <ul class="mt-2 space-y-1">

@@ -9,7 +9,7 @@ export const ui = {
     // Hero
     'hero.badge': 'Senior Full Stack Developer',
     'hero.bio':
-      'I build web applications end to end, from interfaces to APIs. I currently lead development at White Ads Media as Tech Lead.',
+      'I build web applications end to end, from interfaces to APIs. I currently lead development at Why Ads Media as Tech Lead.',
     'hero.cta.projects': 'View Projects',
     'hero.cta.resume': 'Resume',
     'hero.scroll': 'Scroll down',
@@ -30,6 +30,7 @@ export const ui = {
     // Experience
     'exp.heading': 'Experience',
     'exp.present': 'Present',
+    'exp.started': 'Started:',
     // Contact
     'contact.btn': 'Contact me',
     'contact.title': 'Get in Touch',
@@ -52,7 +53,7 @@ export const ui = {
     'resume.download': 'Download PDF',
     'resume.summary': 'Summary',
     'resume.bio':
-      'I develop web applications from the interface to the API, specialising in frontend architecture, testing and accessibility. As Tech Lead at White Ads Media, I lead a team of three interns, coordinate technical priorities and guide decisions on architecture, code quality and release readiness.',
+      'I develop web applications from the interface to the API, specialising in frontend architecture, testing and accessibility. As Tech Lead at Why Ads Media, I lead a team of three interns, coordinate technical priorities and guide decisions on architecture, code quality and release readiness.',
     'resume.experience': 'Experience',
     'resume.education': 'Education',
     'resume.certifications': 'Certifications',
@@ -73,7 +74,7 @@ export const ui = {
     // Hero
     'hero.badge': 'Senior Full Stack Developer',
     'hero.bio':
-      'Desarrollo aplicaciones web de principio a fin, desde las interfaces hasta las API. Actualmente dirijo el desarrollo en White Ads Media como Tech Lead.',
+      'Desarrollo aplicaciones web de principio a fin, desde las interfaces hasta las API. Actualmente dirijo el desarrollo en Why Ads Media como Tech Lead.',
     'hero.cta.projects': 'Ver proyectos',
     'hero.cta.resume': 'Curriculum',
     'hero.scroll': 'Desplazate',
@@ -94,6 +95,7 @@ export const ui = {
     // Experience
     'exp.heading': 'Experiencia',
     'exp.present': 'Presente',
+    'exp.started': 'Inicio:',
     // Contact
     'contact.btn': 'Contactame',
     'contact.title': 'Ponte en contacto',
@@ -116,7 +118,7 @@ export const ui = {
     'resume.download': 'Descargar PDF',
     'resume.summary': 'Resumen',
     'resume.bio':
-      'Desarrollo aplicaciones web desde la interfaz hasta la API, con especialización en arquitectura frontend, pruebas y accesibilidad. Como Tech Lead en White Ads Media, dirijo un equipo de tres personas en prácticas, coordino las prioridades técnicas y oriento las decisiones de arquitectura, calidad del código y preparación de entregas.',
+      'Desarrollo aplicaciones web desde la interfaz hasta la API, con especialización en arquitectura frontend, pruebas y accesibilidad. Como Tech Lead en Why Ads Media, dirijo un equipo de tres personas en prácticas, coordino las prioridades técnicas y oriento las decisiones de arquitectura, calidad del código y preparación de entregas.',
     'resume.experience': 'Experiencia',
     'resume.education': 'Educacion',
     'resume.certifications': 'Certificaciones',

@@ -105,7 +105,7 @@ const proficiencyOrder = { expert: 0, advanced: 1, intermediate: 2, beginner: 3 
         Ivan Romero Matallana
       </h1>
       <p class="mt-1 text-xl font-medium text-blue-600 dark:text-blue-400 print:text-blue-700">
-        Senior Frontend Developer
+        {t('hero.badge')}
       </p>
 
       <div
@@ -153,11 +153,7 @@ const proficiencyOrder = { expert: 0, advanced: 1, intermediate: 2, beginner: 3 
             {t('resume.summary')}
           </h2>
           <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-300 print:text-gray-700">
-            {
-              lang === 'en'
-                ? 'Senior Frontend Developer specialised in React 18+ and TypeScript 5+, with 4+ years of experience in development, frontend architecture, testing and quality. Experienced in modular design, reusable components and modernisation towards Lit and Web Components, applying hexagonal architecture, SOLID and Clean Code. I bring technical judgement to cross-cutting pieces, code review, mentoring, accessibility and AI agents applied to migrations.'
-                : 'Senior Frontend Developer especializado en React 18+ y TypeScript 5+, con mas de 4 anos de experiencia en desarrollo, arquitectura frontend, testing y calidad. Experiencia en diseno modular, componentes reutilizables y modernizacion hacia Lit y Web Components, aplicando arquitectura hexagonal, SOLID y Clean Code. Aporto criterio tecnico en piezas transversales, code review, mentoring, accesibilidad e IA y agentes aplicados a migraciones.'
-            }
+            {t('resume.bio')}
           </p>
         </section>
 

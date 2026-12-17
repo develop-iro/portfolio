@@ -7,16 +7,16 @@ export const ui = {
     'nav.experience': 'Experience',
     'nav.contact': 'Contact',
     // Hero
-    'hero.badge': 'Senior Frontend Developer',
+    'hero.badge': 'Senior Full Stack Developer',
     'hero.bio':
-      'Building scalable frontend systems with React, TypeScript, Web Components, architecture, testing, accessibility, and AI-assisted migration workflows.',
+      'I build web applications end to end, from interfaces to APIs. I currently lead development at White Ads Media as Tech Lead.',
     'hero.cta.projects': 'View Projects',
     'hero.cta.resume': 'Resume',
     'hero.scroll': 'Scroll down',
     // About
     'about.heading': 'About',
     'about.bio':
-      'Senior Frontend Developer with 4+ years of experience in frontend architecture, testing and quality. I specialise in React 18+, TypeScript 5+, modular design and modernisation towards Lit and Web Components, applying hexagonal architecture, SOLID and Clean Code. I bring technical judgement to cross-cutting components, code review, mentoring, accessibility and AI agents applied to migrations.',
+      'I specialise in frontend architecture. I design modular interfaces with React, TypeScript and Web Components, with a focus on accessibility and testing. I also lead a team of three interns.',
     'about.resume': 'View Resume',
     'about.download': 'Download PDF',
     // Skills
@@ -51,6 +51,8 @@ export const ui = {
     'resume.back': 'Back to Portfolio',
     'resume.download': 'Download PDF',
     'resume.summary': 'Summary',
+    'resume.bio':
+      'I develop web applications from the interface to the API, specialising in frontend architecture, testing and accessibility. As Tech Lead at White Ads Media, I lead a team of three interns, coordinate technical priorities and guide decisions on architecture, code quality and release readiness.',
     'resume.experience': 'Experience',
     'resume.education': 'Education',
     'resume.certifications': 'Certifications',
@@ -69,16 +71,16 @@ export const ui = {
     'nav.experience': 'Experiencia',
     'nav.contact': 'Contacto',
     // Hero
-    'hero.badge': 'Senior Frontend Developer',
+    'hero.badge': 'Senior Full Stack Developer',
     'hero.bio':
-      'Construyo sistemas frontend escalables con React, TypeScript, Web Components, arquitectura, testing, accesibilidad y migraciones asistidas por IA.',
+      'Desarrollo aplicaciones web de principio a fin, desde las interfaces hasta las API. Actualmente dirijo el desarrollo en White Ads Media como Tech Lead.',
     'hero.cta.projects': 'Ver proyectos',
     'hero.cta.resume': 'Curriculum',
     'hero.scroll': 'Desplazate',
     // About
     'about.heading': 'Sobre mi',
     'about.bio':
-      'Senior Frontend Developer con mas de 4 anos de experiencia en arquitectura frontend, testing y calidad. Estoy especializado en React 18+, TypeScript 5+, diseno modular y modernizacion hacia Lit y Web Components, aplicando arquitectura hexagonal, SOLID y Clean Code. Aporto criterio tecnico en piezas transversales, code review, mentoring, accesibilidad e IA y agentes aplicados a migraciones.',
+      'Mi especialidad es la arquitectura frontend. Diseño interfaces modulares con React, TypeScript y Web Components, con especial atención a la accesibilidad y las pruebas. También dirijo un equipo de tres personas en prácticas.',
     'about.resume': 'Ver Curriculum',
     'about.download': 'Descargar PDF',
     // Skills
@@ -113,6 +115,8 @@ export const ui = {
     'resume.back': 'Volver al Portfolio',
     'resume.download': 'Descargar PDF',
     'resume.summary': 'Resumen',
+    'resume.bio':
+      'Desarrollo aplicaciones web desde la interfaz hasta la API, con especialización en arquitectura frontend, pruebas y accesibilidad. Como Tech Lead en White Ads Media, dirijo un equipo de tres personas en prácticas, coordino las prioridades técnicas y oriento las decisiones de arquitectura, calidad del código y preparación de entregas.',
     'resume.experience': 'Experiencia',
     'resume.education': 'Educacion',
     'resume.certifications': 'Certificaciones',

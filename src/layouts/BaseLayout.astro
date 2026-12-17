@@ -17,16 +17,20 @@ interface Props {
   lang: Lang;
   ogImage?: string;
   alternates?: Alternate[];
+  personJobTitle?: string;
 }
 
 const {
   title,
-  description = 'Personal portfolio of Ivan Romero, Senior Frontend Developer.',
+  description: pageDescription,
   lang,
   ogImage,
   alternates,
+  personJobTitle,
 } = Astro.props;
 const t = useTranslations(lang);
+const jobTitle = personJobTitle ?? t('hero.badge');
+const description = pageDescription ?? `Personal portfolio of Ivan Romero, ${jobTitle}.`;
 
 const canonicalUrl = Astro.url.href;
 const resolvedOgImage = ogImage
@@ -37,7 +41,7 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: 'Ivan Romero',
-  jobTitle: 'Senior Frontend Developer',
+  jobTitle,
   url: Astro.site?.href ?? 'https://ivan-romero.dev',
   sameAs: ['https://github.com/develop-iro', 'https://www.linkedin.com/in/ivan-camilo-senior-full-stack-developer/'],
 };

@@ -11,12 +11,14 @@ import { useTranslations } from '../../shared/i18n/translations';
 
 const lang = 'en' as const;
 const t = useTranslations(lang);
+const headline = t('hero.badge');
 ---
 
 <BaseLayout
-  title="iro.dev - Senior Frontend Developer"
-  description="Personal portfolio of Ivan Romero, Senior Frontend Developer specialising in React, TypeScript, frontend architecture, Web Components, testing, accessibility, and AI-assisted migrations."
+  title={`iro.dev - ${headline}`}
+  description="Portfolio of Ivan Romero, Senior Full Stack Developer and Tech Lead at White Ads Media, specialising in frontend architecture."
   lang={lang}
+  personJobTitle={headline}
   alternates={[
     { hreflang: 'en', href: 'https://ivan-romero.dev/en/' },
     { hreflang: 'es', href: 'https://ivan-romero.dev/es/' },
